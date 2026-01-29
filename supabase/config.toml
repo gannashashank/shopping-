@@ -1,0 +1,4 @@
+project_id = "jllfrrxehrglcciypswt"
+
+[functions.seed-listings]
+verify_jwt = false
