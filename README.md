@@ -1,28 +1,21 @@
-# Welcome to your Lovable project
+Welcome to BabbaFly Project
+Project Info
 
-## Project info
+Live URL: https://babbafly.vercel.app/
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+How can I edit this code?
 
-## How can I edit this code?
+There are several ways to edit your application.
 
-There are several ways of editing your application.
+Use your preferred IDE (Recommended)
 
-**Use Lovable**
+If you want to work locally using your own IDE, you can clone this repository and push changes.
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
-
-**Use your preferred IDE**
-
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
-
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+The only requirement is having Node.js & npm installed.
+You can install Node using nvm: https://github.com/nvm-sh/nvm#installing-and-updating
 
 Follow these steps:
 
-```sh
 # Step 1: Clone the repository using the project's Git URL.
 git clone <YOUR_GIT_URL>
 
@@ -30,44 +23,50 @@ git clone <YOUR_GIT_URL>
 cd <YOUR_PROJECT_NAME>
 
 # Step 3: Install the necessary dependencies.
-npm i
+npm install
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+# Step 4: Start the development server.
 npm run dev
-```
 
-**Edit a file directly in GitHub**
+Edit a file directly in GitHub
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+Navigate to the desired file(s).
 
-**Use GitHub Codespaces**
+Click the "Edit" (pencil icon) at the top right.
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+Make your changes.
 
-## What technologies are used for this project?
+Commit the changes.
+
+Use GitHub Codespaces
+
+Go to your repository main page.
+
+Click the green Code button.
+
+Select the Codespaces tab.
+
+Click New codespace.
+
+Edit files directly in the browser.
+
+Commit and push changes when done.
+
+Technologies Used
 
 This project is built with:
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+Vite
 
-## How can I deploy this project?
+TypeScript
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+React
 
-## Can I connect a custom domain to my Lovable project?
+shadcn-ui
 
-Yes, you can!
+Tailwind CSS
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+Deployment
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+This project is deployed on Vercel.
+Live site: https://babbafly.vercel.app/
